@@ -24,72 +24,7 @@ A beautiful, modern Flutter authentication application featuring a glassmorphism
 
 ## 📱 Screenshots
 
-> Add your screenshots here
-
-## 🛠️ Tech Stack
-
-- **Flutter**: SDK 3.9.2+
-- **Dart**: Latest stable version
-- **Material Design 3**: Modern Material components
-- **No External Dependencies**: Built with Flutter's core libraries only
-
-## 📋 Prerequisites
-
-Before you begin, ensure you have met the following requirements:
-
-- Flutter SDK (3.9.2 or higher)
-- Dart SDK
-- Android Studio / VS Code with Flutter extensions
-- iOS development tools (for iOS builds)
-- Xcode (for macOS/iOS development)
-
-## 🚀 Getting Started
-
-### Installation
-
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/yourusername/p020.git
-   cd p020
-   ```
-
-2. **Install dependencies**
-   ```bash
-   flutter pub get
-   ```
-
-3. **Run the app**
-   ```bash
-   flutter run
-   ```
-
-### Building for Production
-
-**Android:**
-```bash
-flutter build apk --release
-# or
-flutter build appbundle --release
-```
-
-**iOS:**
-```bash
-flutter build ios --release
-```
-
-**Web:**
-```bash
-flutter build web --release
-```
-
-## 📁 Project Structure
-
-```
-lib/
-├── main.dart              # App entry point and theme configuration
-└── screens/
-    └── auth_screen.dart   # Login/signup screen with glassy UI
-```
+<img src="https://raw.githubusercontent.com/kanizadev/p020/refs/heads/main/1.png?token=GHSAT0AAAAAADSLVLHR5XZSD4W7Z66PC2OA2LSLIEA" hight=446 width=243 /> <img src="https://raw.githubusercontent.com/kanizadev/p020/refs/heads/main/2.png?token=GHSAT0AAAAAADSLVLHRBGNSNDEWVJTW4NM22LSLJEQ" hight=446 width=243 />
 
 ## 🎯 Key Components
 
@@ -167,14 +102,10 @@ colors: [
 
 Contributions, issues, and feature requests are welcome! Feel free to check the [issues page](https://github.com/yourusername/p020/issues).
 
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
 ## 👤 Author
 
 **Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
+- GitHub: [@kanizadev](https://github.com/kanizadev)
 
 ## 🙏 Acknowledgments
 
