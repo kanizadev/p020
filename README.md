@@ -24,7 +24,7 @@ A beautiful, modern Flutter authentication application featuring a glassmorphism
 
 ## 📱 Screenshots
 
-<img src="https://raw.githubusercontent.com/kanizadev/p020/refs/heads/main/1.png?token=GHSAT0AAAAAADSLVLHR5XZSD4W7Z66PC2OA2LSLIEA" hight=446 width=243 /> <img src="https://raw.githubusercontent.com/kanizadev/p020/refs/heads/main/2.png?token=GHSAT0AAAAAADSLVLHRBGNSNDEWVJTW4NM22LSLJEQ" hight=446 width=243 />
+<img src="https://raw.githubusercontent.com/kanizadev/p020/refs/heads/main/1.png" hight=446 width=243 /> <img src="https://raw.githubusercontent.com/kanizadev/p020/refs/heads/main/2.png" hight=446 width=243 />
 
 ## 🎯 Key Components
 
